@@ -46,11 +46,7 @@
 
 <h2 align="left">Estatisticas</h2>
 <div align="center">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JoaoArt2311&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2&custom_title=Linguagens" height="150" alt="languages graph"  />
-  <br>
-  <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoArt2311&radius=16&theme=react&area=true&order=5&custom_title=Grafico%20de%20Atividades" height="300" alt="activity-graph graph"  />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JoaoArt2311&theme=tokyonight&hide_border=true" />
 </div>
 
 ###
