@@ -4,6 +4,8 @@
 
 ###
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&pause=1000&color=7C1FA2&center=true&width=435&lines=Dev+Jo%C3%A3o+Arthur+!!!" alt="Typing SVG" /></a>
+
 
 ## 👨🏻‍💻 Olá! Eu sou o João Arthur
 **`Desenvolvedor Front-End`**
